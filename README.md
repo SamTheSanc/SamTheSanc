@@ -12,7 +12,7 @@ I know a lot of things, like, a LOT..
 
 ## what do i know?
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,ts,react,redux,nextjs,vue,astro,vite,tailwind,bootstrap,spring,express,django,supabase,postgres&perline=6" />
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,ts,php,react,nextjs,vue,astro,vite,tailwind,bootstrap,spring,express,django,supabase,postgres&perline=6" />
 </p>
 
 ## what linux did i try?
